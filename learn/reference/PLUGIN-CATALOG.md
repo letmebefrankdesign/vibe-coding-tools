@@ -4,7 +4,7 @@ Generated from the built Wasp Nest v2.0.1 plugins. This is the complete shipped 
 
 ## wasp-nest-core
 
-Version `2.0.1`. 126 Stingers, 115 Drones. [Pack overview](../../plugins/wasp-nest-core/README.md).
+Version `2.0.1`. 127 Stingers, 116 Drones. [Pack overview](../../plugins/wasp-nest-core/README.md).
 
 ### Stingers
 
@@ -104,6 +104,7 @@ Version `2.0.1`. 126 Stingers, 115 Drones. [Pack overview](../../plugins/wasp-ne
 - [sentry-stinger](../../plugins/wasp-nest-core/skills/sentry-stinger/SKILL.md)
 - [seo-aeo-stinger](../../plugins/wasp-nest-core/skills/seo-aeo-stinger/SKILL.md)
 - [shadcn-svelte-stinger](../../plugins/wasp-nest-core/skills/shadcn-svelte-stinger/SKILL.md)
+- [site-compliance-stinger](../../plugins/wasp-nest-core/skills/site-compliance-stinger/SKILL.md)
 - [slack-app-stinger](../../plugins/wasp-nest-core/skills/slack-app-stinger/SKILL.md)
 - [social-media-marketing-organic-stinger](../../plugins/wasp-nest-core/skills/social-media-marketing-organic-stinger/SKILL.md)
 - [source-command-drift-audit](../../plugins/wasp-nest-core/skills/source-command-drift-audit/SKILL.md)
@@ -230,6 +231,7 @@ Version `2.0.1`. 126 Stingers, 115 Drones. [Pack overview](../../plugins/wasp-ne
 - [sentry-wasp-drone](../../plugins/wasp-nest-core/agents/sentry-wasp-drone.md)
 - [seo-aeo-wasp-drone](../../plugins/wasp-nest-core/agents/seo-aeo-wasp-drone.md)
 - [shadcn-svelte-wasp-drone](../../plugins/wasp-nest-core/agents/shadcn-svelte-wasp-drone.md)
+- [site-compliance-wasp-drone](../../plugins/wasp-nest-core/agents/site-compliance-wasp-drone.md)
 - [slack-app-wasp-drone](../../plugins/wasp-nest-core/agents/slack-app-wasp-drone.md)
 - [social-media-marketing-organic-wasp-drone](../../plugins/wasp-nest-core/agents/social-media-marketing-organic-wasp-drone.md)
 - [status-page-wasp-drone](../../plugins/wasp-nest-core/agents/status-page-wasp-drone.md)

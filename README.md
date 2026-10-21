@@ -7,7 +7,7 @@
 
 ### Get the Git life.
 
-**139 specialist Drones, 183 Stingers, commands, hooks, and rules across 6 installable plugins.**
+**140 specialist Drones, 184 Stingers, commands, hooks, and rules across 6 installable plugins.**
 
 Give your coding assistant the people, playbooks, and project memory it needs to build.
 
@@ -151,7 +151,7 @@ Marketplace release **v2.0.1**. The core and add-on packs have independent manif
 
 | Plugin | Version | Stingers | Drones | What it does |
 | --- | --- | ---: | ---: | --- |
-| [wasp-nest-core](plugins/wasp-nest-core/README.md) | 2.0.1 | 126 | 115 | The Wasp Nest core: shared Drones and Stingers, orchestration commands, rules, and hooks. |
+| [wasp-nest-core](plugins/wasp-nest-core/README.md) | 2.0.1 | 127 | 116 | The Wasp Nest core: shared Drones and Stingers, orchestration commands, rules, and hooks. |
 | [content-intelligence](plugins/content-intelligence/README.md) | 0.1.0 | 2 | 0 | Research current GitHub repository trends and news, verify one story, and prepare evidence-backed social post drafts. |
 | [highlevel](plugins/highlevel/README.md) | 0.1.1 | 3 | 3 | HighLevel integration, AI Studio creation, and offline workflow-export visualization, with a dedicated Drone and Stinger for each domain. |
 | [littlebird-toolkit](plugins/littlebird-toolkit/README.md) | 2.0.0 | 30 | 0 | Thirty skills that turn your Littlebird memory into work you can act on. |

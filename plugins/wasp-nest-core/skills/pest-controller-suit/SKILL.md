@@ -32,7 +32,7 @@ Core has three orchestrator skills without paired Drones. Skill-only capabilitie
 
 ## Roster
 
-119 Drones registered across core and the optional HighLevel and Webapp Capture packs, sorted into domain groups. The Domain column is a one-line summary of the Drone's own frontmatter description. Trigger keywords are pulled from that same description, not invented.
+120 Drones registered across core and the optional HighLevel and Webapp Capture packs, sorted into domain groups. The Domain column is a one-line summary of the Drone's own frontmatter description. Trigger keywords are pulled from that same description, not invented.
 
 ### Stack and frameworks
 
@@ -176,6 +176,7 @@ The `gohighlevel`, `highlevel-ai-studio`, and `ghl-to-mermaid` pairs above live 
 |---|---|---|---|
 | `website-wasp-drone` | Builds production-grade SvelteKit plus Payload CMS websites end to end from a brief: architecture, SEO, auth, admin, lead capture, blog | "build a website", "scaffold a SvelteKit site", "ship a website from scratch" | `website-stinger` |
 | `seo-aeo-wasp-drone` | SvelteKit plus Payload CMS plus Vercel SEO and Answer Engine Optimization: metadata, JSON-LD, Payload SEO fields, Core Web Vitals, llms.txt | "audit SEO on this SvelteKit site", "optimize for AI Overviews", "fix Core Web Vitals" | `seo-aeo-stinger` |
+| `site-compliance-wasp-drone` | Client website compliance: WCAG 2.2 AA fixes, SMS and email consent wording, privacy and tracking-pixel disclosure, legal page drafts, test kit and pre-launch sign-off report | "make this site ADA compliant", "is this form A2P compliant", "add a privacy policy", "pre-launch compliance check" | `site-compliance-stinger` |
 | `product-tour-onboarding-ui-wasp-drone` | In-app product tour and onboarding UI: tool selection, tooltip/modal/hotspot/checklist components, segment-based triggers | "set up a product tour", "build an onboarding checklist", "our tours keep breaking after deploys" | `product-tour-onboarding-ui-stinger` |
 | `competitive-research-wasp-drone` | Competitor-landscape research: XLSX workbook and brand-matched PDF report, category taxonomy, feature-gap analysis, computed market-pattern insights, sales battlecards | "build a competitor comparison spreadsheet", "research our competitors", "make a battlecard deck", "competitive landscape report" | `competitive-research-stinger` |
 | `affiliate-referral-program-wasp-drone` | Affiliate and referral program specialist for SaaS products -- platform selection (Rewardful, FirstPromoter, Tolt, PartnerStack, Impact, Refersion), the affiliate-vs-referral distinction, cookie-based and server-side... | "set up an affiliate program", "which affiliate platform should I use", "Rewardful vs FirstPromoter", "my attribution is broken in Safari" | `affiliate-referral-program-stinger` |
@@ -303,7 +304,8 @@ Real sequences for this stack. Every sequence below closes with the Ship Gate; i
 3. `tailwind-wasp-drone` for utility and token work.
 4. `shadcn-svelte-wasp-drone` for component installs.
 5. `seo-aeo-wasp-drone` for metadata, JSON-LD, and Core Web Vitals.
-6. Ship Gate.
+6. `site-compliance-wasp-drone` for the WCAG 2.2 AA pass, form consent, privacy and tracker disclosure, legal page drafts and the pre-launch sign-off report.
+7. Ship Gate.
 
 ### Frontend design / UI implementation
 
@@ -354,7 +356,7 @@ Don't hand-roll a new Drone. Walk [`../queen-wasp-stinger/guides/pest-controller
 
 ---
 
-**119 Drones registered: 115 core, 3 in `highlevel`, and 1 in `webapp-capture`.** Installed Drones have a paired Stinger. See [`PAIRING-AUDIT.md`](./PAIRING-AUDIT.md) for the last full pairing audit; the source validator checks the current routed roster against the filesystem.
+**120 Drones registered: 116 core, 3 in `highlevel`, and 1 in `webapp-capture`.** Installed Drones have a paired Stinger. See [`PAIRING-AUDIT.md`](./PAIRING-AUDIT.md) for the last full pairing audit; the source validator checks the current routed roster against the filesystem.
 
 ---
 
