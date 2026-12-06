@@ -3,3 +3,6 @@ node_modules/
 dist/
 .env
 .env.*
+
+# Raw research archives stay local; tools/validate_publication.py rejects them
+**/references/research/raw/
